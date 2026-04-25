@@ -58,6 +58,26 @@
             android:exported="false" />
 
         <activity
+            android:name=".PatientDashboardActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".PatientHomeActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".HospitalProductsActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".CartActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".CheckoutActivity"
+            android:exported="false" />
+
+        <activity
             android:name=".HospitalDashboardActivity"
             android:exported="false" />
 

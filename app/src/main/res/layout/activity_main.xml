@@ -5,8 +5,22 @@
     android:id="@+id/main"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="@drawable/landing_background"
+    android:background="?android:attr/colorBackground"
     tools:context=".MainActivity">
+
+    <ImageButton
+        android:id="@+id/settingsButton"
+        android:layout_width="32dp"
+        android:layout_height="32dp"
+        android:layout_marginTop="16dp"
+        android:layout_marginEnd="16dp"
+        android:background="?attr/selectableItemBackgroundBorderless"
+        android:contentDescription="Settings"
+        android:padding="4dp"
+        android:src="@drawable/ic_settings"
+        android:tint="?attr/colorOnBackground"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
 
     <com.google.android.material.card.MaterialCardView
         android:id="@+id/cardContainer"
@@ -16,14 +30,14 @@
         android:layout_marginEnd="20dp"
         android:layout_marginTop="24dp"
         android:layout_marginBottom="24dp"
-        app:cardBackgroundColor="@color/card_bg"
+        app:cardBackgroundColor="?attr/colorSurface"
         app:cardCornerRadius="32dp"
         app:cardElevation="20dp"
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toTopOf="parent"
-        app:strokeColor="@color/backdrop_blue"
+        app:strokeColor="?attr/colorPrimary"
         app:strokeWidth="1dp">
 
         <LinearLayout
@@ -52,26 +66,22 @@
                 android:layout_height="56dp"
                 android:layout_marginTop="8dp"
                 android:layout_marginBottom="12dp"
-                android:backgroundTint="@color/white"
+                android:backgroundTint="?attr/colorPrimary"
                 android:text="@string/sign_up"
                 android:textAllCaps="false"
-                android:textColor="@color/black"
-                app:cornerRadius="20dp"
-                app:strokeColor="@color/shadow_border"
-                app:strokeWidth="1dp" />
+                android:textColor="?attr/colorOnPrimary"
+                app:cornerRadius="20dp" />
 
             <com.google.android.material.button.MaterialButton
                 android:id="@+id/btnLogin"
                 android:layout_width="match_parent"
                 android:layout_height="56dp"
                 android:layout_marginBottom="4dp"
-                android:backgroundTint="@color/white"
+                android:backgroundTint="?attr/colorPrimary"
                 android:text="@string/log_in"
                 android:textAllCaps="false"
-                android:textColor="@color/black"
-                app:cornerRadius="20dp"
-                app:strokeColor="@color/shadow_border"
-                app:strokeWidth="1dp" />
+                android:textColor="?attr/colorOnPrimary"
+                app:cornerRadius="20dp" />
 
         </LinearLayout>
     </com.google.android.material.card.MaterialCardView>

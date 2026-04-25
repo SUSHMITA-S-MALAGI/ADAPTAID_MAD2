@@ -1,5 +1,6 @@
 package com.example.adaptaid;
 
+import android.content.Intent;
 import android.os.Bundle;
 import android.widget.TextView;
 
@@ -23,15 +24,12 @@ public class PatientDashboardActivity extends AppCompatActivity {
             return insets;
         });
 
-        TextView welcomeText = findViewById(R.id.welcomeText);
-        TextView subtitleText = findViewById(R.id.subtitleText);
-
         String patientName = getIntent().getStringExtra("PATIENT_NAME");
-        if (patientName == null || patientName.isEmpty()) {
-            patientName = getString(R.string.user);
-        }
 
-        welcomeText.setText(getString(R.string.welcome_back, patientName));
-        subtitleText.setText(getString(R.string.patient_dashboard_subtitle));
+        // Navigate to PatientHomeActivity after showing dashboard
+        Intent intent = new Intent(PatientDashboardActivity.this, PatientHomeActivity.class);
+        intent.putExtra("PATIENT_NAME", patientName);
+        startActivity(intent);
+        finish();
     }
 }
