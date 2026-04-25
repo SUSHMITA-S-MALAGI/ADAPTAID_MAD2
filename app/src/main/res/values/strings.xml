@@ -1,0 +1,117 @@
+<resources>
+    <string name="app_name">ADAPTAID</string>
+    <string name="sign_up">SIGN UP</string>
+    <string name="log_in">LOG IN</string>
+    <string name="sign_up_as">SIGN UP AS</string>
+    <string name="log_in_as">LOGIN AS</string>
+    <string name="logo_description">ADAPTAID logo</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="full_name">Full Name</string>
+    <string name="confirm_password">Confirm Password</string>
+    <string name="no_account">Don\'t have an account?</string>
+    <string name="create_account">Create Account</string>
+    <string name="already_have_account">Already have an account?</string>
+    <string name="back">Back</string>
+    <string name="invalid_email">Please enter a valid email</string>
+    <string name="invalid_password">Password must be at least 6 characters</string>
+    <string name="empty_field">This field cannot be empty</string>
+    <string name="passwords_not_match">Passwords do not match</string>
+    <string name="signup_success">Account created successfully!</string>
+    <string name="login_success">Logged in successfully!</string>
+
+    <!-- Role Strings -->
+    <string name="patients">Patients</string>
+    <string name="hospitals">Hospitals</string>
+    <string name="manufacturers">Manufacturers</string>
+    <string name="ngos_donation">NGOs/Donation</string>
+
+    <!-- Patient -->
+    <string name="patient_signup">Patient Sign Up</string>
+    <string name="patient_signup_desc">Create your account as a patient</string>
+    <string name="patient_login">Patient Login</string>
+    <string name="patient_login_desc">Login to your patient account</string>
+    <string name="patient_name">Patient Name</string>
+    <string name="date_of_birth">Date of Birth</string>
+    <string name="gender">Gender</string>
+    <string name="address">Address</string>
+    <string name="city">City</string>
+    <string name="state">State</string>
+    <string name="pincode">Pincode</string>
+    <string name="id_proof_upload">ID Proof Upload</string>
+    <string name="amputation_type">Type of Amputation</string>
+    <string name="level_of_amputation">Level of Amputation</string>
+    <string name="date_of_amputation">Date of Amputation</string>
+    <string name="cause">Cause</string>
+    <string name="special_requirements">Special Requirements</string>
+    <string name="upload_prescription">Upload Prescription</string>
+    <string name="income_category">Income Category (Low / Middle / High)</string>
+    <string name="ngo_assistance">Need NGO Assistance (Yes/No)</string>
+    <string name="insurance_available">Insurance Available (Yes/No)</string>
+    <string name="profile_upload">Profile Upload</string>
+    <string name="medical_certification">Medical Certification Upload</string>
+    <string name="address_proof_upload">Address Proof Upload</string>
+    <string name="authorized_id_upload">Authorized ID Upload</string>
+    <string name="nfc_tag_integration">NFC Tag Integration</string>
+    <string name="link_prosthetic">Link Prosthetic to Profile</string>
+    <string name="repair_support">Repair & Maintenance Support Number</string>
+    <string name="device_verification">Device Verification</string>
+    <string name="step_account_setup">Account Setup</string>
+    <string name="step_personal_info">Personal Info</string>
+    <string name="step_medical_details">Medical Details</string>
+    <string name="step_financial_info">Financial Information</string>
+    <string name="step_verification">Verification</string>
+    <string name="step_nfc_linking">NFC & Device Linking</string>
+    <string name="otp_sent">OTP sent</string>
+    <string name="otp_confirmed">OTP confirmed</string>
+    <string name="user">User</string>
+    <string name="patient_dashboard_subtitle">Here you can buy affordable prosthetics</string>
+    <string name="my_prosthetics">My Prosthetics</string>
+    <string name="check_status">Check prosthetic status</string>
+    <string name="to_buy">To Buy</string>
+    <string name="browse_hospitals">Browse hospitals</string>
+    <string name="compare_prices">Compare prices</string>
+    <string name="scan_device">Scan device</string>
+
+    <!-- Hospital -->
+    <string name="hospital_signup">Hospital Sign Up</string>
+    <string name="hospital_signup_desc">Register your hospital</string>
+    <string name="hospital_login">Hospital Login</string>
+    <string name="hospital_login_desc">Login to your hospital account</string>
+    <string name="hospital_name">Hospital Name</string>
+    <string name="registration_number">Registration Number</string>
+
+    <!-- Manufacturer -->
+    <string name="manufacturer_signup">Manufacturer Sign Up</string>
+    <string name="manufacturer_signup_desc">Register your manufacturing company</string>
+    <string name="manufacturer_login">Manufacturer Login</string>
+    <string name="manufacturer_login_desc">Login to your manufacturer account</string>
+    <string name="company_name">Company Name</string>
+    <string name="license_number">License Number</string>
+
+    <!-- NGO -->
+    <string name="ngo_signup">NGO Sign Up</string>
+    <string name="ngo_signup_desc">Register your NGO or donation organization</string>
+    <string name="ngo_login">NGO Login</string>
+    <string name="ngo_login_desc">Login to your NGO account</string>
+    <string name="organization_name">Organization Name</string>
+    <string name="cause">Cause/Mission</string>
+
+    <string name="next">NEXT</string>
+    <string name="continue_text">CONTINUE</string>
+    <string name="verify_otp">Verify</string>
+    <string name="step_count">Step %1$d of %2$d</string>
+    <string name="step_hospital_info">Hospital Information</string>
+    <string name="step_contact">Contact &amp; Verification</string>
+    <string name="step_address">Address Details</string>
+    <string name="step_medical">Medical Capacity</string>
+    <string name="step_bank">Bank Information</string>
+    <string name="step_documents">Documents Upload</string>
+    <string name="dashboard_title">Hospital Dashboard</string>
+    <string name="dashboard_subtitle">Your hospital’s operations in one place</string>
+    <string name="manage_patients">Manage Patients</string>
+    <string name="appointments">Appointments</string>
+    <string name="inventory">Inventory &amp; Supplies</string>
+    <string name="payments">Payments</string>
+    <string name="welcome_back">Welcome back, %1$s</string>
+</resources>

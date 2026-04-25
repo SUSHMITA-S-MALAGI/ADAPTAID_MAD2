@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="background">#DCE9FF</color>
+    <color name="card_bg">#FFFFFFFF</color>
+    <color name="backdrop_blue">#D9ECFF</color>
+    <color name="shadow_border">#1A000000</color>
+</resources>
